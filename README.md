@@ -35,6 +35,10 @@ Add `image: /images/whatever.jpg` (or a full https:// URL) to a post's front mat
 - `series: Kebab shop` puts a "Part X of Y" box at the top of every post in that series, linking the other parts (ordered by date).
 - The `local-shops` tag puts a post on [/shops/](https://blog.haazen.xyz/shops/).
 
+## Smaller images
+
+Add `{: .small}` right after an image in a post to show it at a smaller size, e.g. `![A cat](url){: .small}`.
+
 ## Credits
 
 Design: [Forty](https://html5up.net/forty) by HTML5 UP, CC BY 3.0 (see `LICENSE.txt`).

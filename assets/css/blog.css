@@ -44,3 +44,6 @@ ul.pagination .button.disabled { opacity: 0.25; pointer-events: none; }
 	margin-bottom: 0.75em;
 }
 .series-box ul { margin-bottom: 1em; }
+
+/* Smaller inline image: add {: .small} after the image in Markdown */
+.post-content img.small { max-height: 40vh; }
